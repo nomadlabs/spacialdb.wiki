@@ -6,7 +6,7 @@
 C:\ProgramFiles\PostgreSQL\version~\bin to your Path (Environment Variables).
 
 3. Go to spacialDB Folder and open Gemfile and add: ``gem 'tzinfo-data', platforms: [:mingw, :mingw, :mswin]`` 
-replace :mingw with :x64_mingw if you are using 64-bit version of Windows
+replace ``:mingw`` with ``:x64_mingw`` if you are using 64-bit version of Windows
 ``gem 'coffee-script-source', '~> 1.8.0' ``
 Save that and exit.
 
