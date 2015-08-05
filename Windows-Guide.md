@@ -10,7 +10,7 @@ replace ``:mingw`` with ``:x64_mingw`` if you are using 64-bit version of Window
 ``gem 'coffee-script-source', '~> 1.8.0' ``
 Save that and exit.
 
-4. Navigate through the console to the spacialdb\bin Directory and type ``bundle update net-ssh`` after everything is downloaded type ``bundle update tzinfo-data`` after its finished type ``bundle update coffee-script-source`` and when everything is updated type ``bundle install``. You can exit the console now. 
+4. (Open Console with ``Windows key + R`` and then type ``cmd``. Navigate through the console to the spacialdb\bin Directory and type ``bundle update net-ssh`` after everything is downloaded type ``bundle update tzinfo-data`` after its finished type ``bundle update coffee-script-source`` and when everything is updated type ``bundle install``. You can exit the console now. 
 Note: if you get ssl error (server certificate please follow this guide https://gist.github.com/luislavena/f064211759ee0f806c88 
 
 5. Now you got to connect postgres to the spacialdb. Open up the console(Make sure you open it as Administrator) and type ``psql -h localhost -U postgres`` and press enter.
