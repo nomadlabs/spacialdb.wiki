@@ -8,7 +8,6 @@ C:\ProgramFiles\PostgreSQL\version~\bin to your Path (Environment Variables).
 3. Go to spacialDB Folder and open Gemfile and add: ``gem 'tzinfo-data', platforms: [:mingw, :mingw, :mswin]`` 
 replace :mingw with :x64_mingw if you are using 64-bit version of Windows
 ``gem 'coffee-script-source', '~> 1.8.0' ``
-``#gem 'net-ssh', '!=2.10.0'``
 Save that and exit.
 
 4. Navigate through the console to the spacialdb\bin Directory and type ``bundle update net-ssh`` after everything is downloaded type ``bundle update tzinfo-data`` after its finished type ``bundle update coffee-script-source`` and when everything is updated type ``bundle install``. You can exit the console now. 
