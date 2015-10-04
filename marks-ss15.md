@@ -12,5 +12,11 @@
 |Florian Mercks| | |
 |Carl-Clemens Ludwig Ebinger| | |
 |Boris Dimitrov Dimitrov| | |
-
+|Philipp Decurtins| | |
+|Luisa Fernanda Castano Jurado| | |
+|Okan Albayrak| | |
+|Kevin Krone| | |
+|Dennis Bochmann| | |
+|Tobias Sebastian Bouschen| | |
+|Vasil Rumenov Vasilev| | |
 
