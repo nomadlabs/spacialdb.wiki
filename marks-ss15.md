@@ -11,7 +11,7 @@
 |Franziska Boenisch|fraboeni | |
 |Florian Mercks| | |
 |Carl-Clemens Ludwig Ebinger| | |
-|Boris Dimitrov Dimitrov|boris_dimitrov | |
+|Boris Dimitrov Dimitrov|borisdimitrov | |
 |Philipp Decurtins| | |
 |Luisa Fernanda Castano Jurado|lfcj | |
 |Okan Albayrak|sakonet | |
